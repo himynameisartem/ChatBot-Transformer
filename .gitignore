@@ -1,0 +1,17 @@
+.DS_Store
+.idea/
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+
+data/*
+!data/.gitkeep
+!data/README.md
+
+checkpoints/
+!checkpoints/.gitkeep
+
+*.pt
+*.pth
+*.ckpt
